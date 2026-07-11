@@ -1,0 +1,6 @@
+pandas
+streamlit
+matplotlib
+openpyxl
+scikit-learn
+pytest

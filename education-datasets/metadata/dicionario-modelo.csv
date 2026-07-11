@@ -1,0 +1,4 @@
+variavel,tipo,descricao,unidade,fonte
+id_estudante,texto,Identificador anônimo do estudante,Não se aplica,Dados simulados
+nota,numerico,Nota obtida pelo estudante,Pontos,Dados simulados
+frequencia,numerico,Percentual de frequência,Percentual,Dados simulados
