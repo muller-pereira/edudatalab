@@ -91,13 +91,30 @@ Desenvolvimento de aplicações para uso em escolas.
 
 # 🚀 Projetos
 
-| Projeto | Descrição | Status |
-|----------|-----------|--------|
-| 📊 EduAnalytics | Plataforma para análise de desempenho escolar | 🚧 |
-| 📈 School Dashboard | Dashboard para acompanhamento de turmas | 🚧 |
-| 🤖 Student Risk Prediction | Predição de alunos em risco | 🚧 |
-| 📚 Math Learning Analytics | Learning Analytics para Matemática | 🚧 |
-| 🗂 Open Education Datasets | Bases de dados abertas para pesquisa | 🚧 |
+| Pasta | Conteúdo atual |
+| --- | --- |
+| [EduAnalytics](edu-analytics/) | Aplicativo Streamlit que importa arquivos CSV ou Excel (`.xlsx`), exibe indicadores de notas e frequência e sinaliza estudantes em situação de atenção. |
+| [Education Datasets](education-datasets/) | Estrutura para organizar bases públicas ou simuladas, com um modelo de dicionário de dados. |
+| [Articles](articles/) | Planejamento de produções acadêmicas e modelo de artigo em LaTeX. |
+
+School Dashboard, Student Risk Prediction e Math Learning Analytics fazem parte do planejamento do laboratório.
+
+---
+
+# ▶️ Como rodar o EduAnalytics
+
+Com o Python instalado, execute no terminal:
+
+```bash
+git clone https://github.com/muller-pereira/edudatalab.git
+cd edudatalab/edu-analytics
+python -m pip install -r requirements.txt
+python -m streamlit run app/app.py
+```
+
+Se já tiver clonado o repositório, entre na pasta `edu-analytics/` e execute os dois comandos com `python`.
+
+Na tela do aplicativo, importe o [CSV de exemplo](edu-analytics/data/exemplo_notas.csv) ou um arquivo com as colunas `estudante`, `nota` e `frequencia`.
 
 ---
 
@@ -116,21 +133,23 @@ Desenvolvimento de aplicações para uso em escolas.
 
 ---
 
-# 📂 Estrutura do Laboratório
+# 📂 Estrutura do repositório
 
 ```text
-EduDataLab
-│
-├── EduAnalytics
-├── SchoolDashboard
-├── StudentRiskPrediction
-├── MathLearningAnalytics
-├── OpenEducationDatasets
-├── Research
-├── Articles
-├── Datasets
-├── Workshops
-└── Resources
+edudatalab/
+├── articles/
+│   ├── article-01/
+│   └── templates/
+├── edu-analytics/
+│   ├── app/
+│   ├── data/
+│   ├── src/
+│   └── tests/
+└── education-datasets/
+    ├── datasets/
+    ├── metadata/
+    ├── notebooks/
+    └── scripts/
 ```
 
 ---
